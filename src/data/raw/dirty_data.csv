@@ -1,0 +1,5 @@
+id,name,last_accessed,status,email
+1,Alice,2023-01-01,active,alice@example.com
+-5,BadID,2023-01-01,active,test@test.com
+2,FutureUser,2099-01-01,active,future@test.com
+3,WrongStatus,2023-01-01,deleted,status@test.com
